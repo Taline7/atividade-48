@@ -8,5 +8,3 @@ while True:
         break
     else:
         print("Senha inválida, tente novamente: ")
-
-   
